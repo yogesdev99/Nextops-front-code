@@ -13,7 +13,7 @@ pool:
 
 variables:
   workingDirectory: '$(System.DefaultWorkingDirectory)/environments/dev'
-  azureServiceConnection: 'yo_ser_con'
+  azureServiceConnection: 'yo_'
   backendResourceGroup: 'rg-Nextops-y'
   backendStorageAccount: 'yogistorage1234'
   backendContainer: 'ycontainer'
